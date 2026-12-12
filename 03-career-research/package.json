@@ -1,0 +1,16 @@
+{
+  "name": "03-career-research",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "@week1/shared": "*",
+    "langchain": "^1.6.11",
+    "@langchain/core": "^1.5.4",
+    "@langchain/tavily": "^1.2.2"
+  },
+  "private": true
+}

@@ -1,0 +1,15 @@
+{
+  "name": "02-interview-evaluator",
+  "main": "src/server.js",
+  "dependencies": {
+    "@week1/shared": "*",
+    "@langchain/core": "^1.5.4"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "check": "node src/check-connection.js"
+  },
+  "type": "module",
+  "private": true
+}

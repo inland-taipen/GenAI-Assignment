@@ -1,0 +1,17 @@
+{
+  "name": "05-expense-assistant",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test:logic": "node src/test-logic.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "@week1/shared": "*",
+    "langchain": "^1.6.11",
+    "@langchain/core": "^1.5.4",
+    "zod": "^4.6.7"
+  },
+  "private": true
+}

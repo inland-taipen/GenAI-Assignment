@@ -1,0 +1,17 @@
+{
+  "name": "04-university-helpdesk",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test:tool": "node src/test-tool.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "@week1/shared": "*",
+    "langchain": "^1.6.11",
+    "@langchain/core": "^1.5.4",
+    "zod": "^4.6.7"
+  },
+  "private": true
+}

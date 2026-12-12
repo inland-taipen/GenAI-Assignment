@@ -1,0 +1,18 @@
+{
+  "name": "@week1/shared",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./config": "./config.js",
+    "./model": "./model.js",
+    "./agent-utils": "./agent-utils.js",
+    "./validate": "./validate.js",
+    "./server": "./server.js"
+  },
+  "dependencies": {
+    "@langchain/google": "^0.2.20",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}

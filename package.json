@@ -1,0 +1,23 @@
+{
+  "name": "gen-ai-week1",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "shared",
+    "01-customer-support",
+    "02-interview-evaluator",
+    "03-career-research",
+    "04-university-helpdesk",
+    "05-expense-assistant",
+    "06-shopping-advisor"
+  ],
+  "scripts": {
+    "test": "npm run test:tool -w 04-university-helpdesk && npm run test:logic -w 05-expense-assistant && npm run test:logic -w 06-shopping-advisor",
+    "start:01": "npm start -w 01-customer-support",
+    "start:02": "npm start -w 02-interview-evaluator",
+    "start:03": "npm start -w 03-career-research",
+    "start:04": "npm start -w 04-university-helpdesk",
+    "start:05": "npm start -w 05-expense-assistant",
+    "start:06": "npm start -w 06-shopping-advisor"
+  }
+}
